@@ -1,6 +1,9 @@
+
+/* ANIMASI NGETIKK CUYYY MANTAPPP */
+
 const typingText = document.querySelector(".typing-text");
 
-// Daftar kata-kata yang ingin diketik (Bisa ditambah sesuka hati)
+// Daftar Kata Kata Hari ini (Bisa ditambahan Sakarepmu)
 const words = [
     "Computer Networking & Telecomunications Student",
     "Passionate about Cyber Security and UI/UX Design"
@@ -56,3 +59,30 @@ const typeEffect = () => {
 
 // Jalankan fungsi saat halaman dimuat
 typeEffect();
+
+
+
+/* MENU HAMBURGER KHUSUS HENPON YGY */
+
+const menuToggle = document.querySelector('.menu-toggle');
+const navLinks = document.querySelector('.nav-links');
+const icon = menuToggle.querySelector('i'); // Ambil elemen icon <i> di dalamnya
+
+menuToggle.addEventListener('click', () => {
+    // 1. Toggle Menu Navigasi
+    navLinks.classList.toggle('active');
+    
+    // 2. Toggle Class Active di Tombol (Buat pemicu animasi muter di CSS)
+    menuToggle.classList.toggle('active');
+
+    // 3. Logika Ganti Icon (Bars <-> X)
+    if (menuToggle.classList.contains('active')) {
+        // Kalau aktif, ubah jadi X
+        icon.classList.remove('fa-bars');
+        icon.classList.add('fa-xmark'); // Pakai 'fa-times' kalau fa-xmark gak muncul
+    } else {
+        // Kalau gak aktif, balikin jadi Bars
+        icon.classList.remove('fa-xmark');
+        icon.classList.add('fa-bars');
+    }
+});

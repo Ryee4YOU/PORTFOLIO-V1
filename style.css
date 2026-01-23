@@ -14,6 +14,8 @@ body {
     position: relative;
 }
 
+/* Pattern kotak Transparan*/
+
 body::before {
     content: "";
     position: absolute;
@@ -119,6 +121,20 @@ body::before {
     cursor: pointer;
 
 
+}
+
+.menu-toggle i {
+    /* Transisi halus untuk putaran */
+    transition: all 1s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+/* KETIKA AKTIF (Pas jadi X) */
+.menu-toggle.active i {
+    /* 1. Muter 360 derajat (Salto) */
+    transform: rotate(360deg);
+    
+    /* 2. Opsional: Ganti warna jadi merah (biar kayak tombol close beneran) */
+    color: #60a5fa; 
 }
 
 /* Hero section*/
@@ -511,4 +527,130 @@ lottie-player {
     0% { transform: translateY(0px); }
     50% { transform: translateY(-20px); }
     100% { transform: translateY(0px); }
+}
+
+/* RESPONSIVE reso di Berbagai Device */
+
+/* Tablet dan Laptop Kecik */
+@media (max-width: 1024px) {
+    h1 {font-size: 2.8rem;}
+
+}
+
+/* HENPON YGY (Mobile) */
+@media (max-width: 768px) {
+    
+    
+    .navbar {
+        padding: 15px 20px ;
+        background: #141E30;
+
+    }
+    .menu-toggle {
+        display: block; /*Spill Hamburger Menu */
+        color: #60a5fa;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+
+    /* Menu navigaasi di Henpon Nyumput hla */
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 100%; /* Or set 50%? */
+        background: #141E30;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px 40px;
+        display: none;
+        box-shadow: 0 10px 10px rgba(0,0,0,0.5);
+        z-index: 999;
+    }
+    .nav-links.active {
+        display: flex;
+
+    }
+    .nav-links li {
+        margin: 15px 0;
+        width: 100%;
+        
+
+    }
+    .hero {
+        height: auto;
+        padding: 100px 2px 50px;
+        overflow-x: hidden; 
+    }
+    .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+        align-items: center;
+        width: 100%;
+
+    }
+    .hero-content {
+        padding-right: 0px;
+        margin-left: 0px;
+        padding: 0;
+        width: 100%;
+        margin-top: 20px;
+        
+    }
+    h1 {
+        font-size: 2.2rem;
+        line-height: 1.2;
+    }
+    p {
+        margin: 15px auto 30px;
+        max-width: 90%;
+
+    }
+    
+    .Tech-Stack {
+        margin-left: 0;
+        margin-right: 0;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 15px;
+        width: 100%;
+        padding: 0 20px;
+        margin-bottom: 30px;
+    }
+    .Tech-Stack span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 2px solid #3F5E96;
+        padding: 5px 15px;
+        border-radius: 15px;
+        font-family: "Questrial";
+        font-weight: 400;
+        font-size: 1.2rem;
+        margin-right: 10px;
+        color: #ffffff;
+        background: rgba(30, 41, 59, 0.5);
+        transition: all 0.4s;
+        
+    }
+    .cta-button{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+
+    }
+    .btn {
+        width: 100%;
+        max-width: 280px;
+        justify-content: center;
+    }
+    .hero-image lottie-player {
+     width: 250px !important;
+     height: auto; 
+     margin: 0 auto;
+     display: block;  
+    }
 }
