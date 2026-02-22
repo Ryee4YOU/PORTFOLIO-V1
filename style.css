@@ -73,7 +73,7 @@ body::before {
 
 .nav-links a {
     text-decoration: none;
-    color: #ffffff;
+    color: rgb(183, 177, 177);
     font-weight: 700;
     font-family: "Inter";
     font-size: 1rem;
@@ -105,9 +105,13 @@ body::before {
 }
 
 
-.nav-links a:hover, .nav-links a.active {
-    color: #87AEF6;
+.nav-links a.active {
+    color: #87AEF6 !important;
     
+}
+
+.nav-links a:hover {
+    color:#ffffff;
 }
 
 .nav-links a:hover::after,
@@ -584,7 +588,7 @@ lottie-player {
     }
     .container {
         flex-direction: column;
-        text-align: center;
+        text-align: left;
         gap: 40px;
         align-items: center;
         width: 100%;
@@ -598,13 +602,42 @@ lottie-player {
         margin-top: 20px;
         
     }
+    
+    .badge {
+        margin-left: 15px;
+        font-size: 0.7rem;
+
+    }
+
+     .badge .icon-wrapper {
+        position: relative;
+        width: 20px;
+        height: 20px;
+        margin-right: 12px;
+        top: auto;
+        left: auto;
+
+     }
+
     h1 {
-        font-size: 2.2rem;
+        font-size: 3rem;
         line-height: 1.2;
+        margin-left: 15px;
+    }
+
+    h3 {
+        margin-left: 15px;
+        font-size: 1.2rem;
+        margin-top: 10px;
+        margin-right: 40px ;
+        font-weight: 400 !important;
     }
     p {
         margin: 15px auto 30px;
         max-width: 90%;
+        margin-right: 40px;
+        margin-left: 15px;
+        font-size: 1rem;
 
     }
     
@@ -636,16 +669,22 @@ lottie-player {
     }
     .cta-button{
         display: flex;
-        flex-direction: column;
+        flex-direction: flex;
         align-items: center;
         gap: 15px;
         width: 100%;
+        margin-left: 15px;
+        margin-right: 30px;
 
     }
     .btn {
-        width: 100%;
-        max-width: 280px;
+        width:45%;
+        max-width: 150px;
         justify-content: center;
+    }
+    
+    .sosial-icons {
+        margin-left: 15px;
     }
     .hero-image lottie-player {
      width: 250px !important;
